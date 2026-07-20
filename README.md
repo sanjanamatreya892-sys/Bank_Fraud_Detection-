@@ -1,5 +1,5 @@
 # Bank_Fraud_Detection-
-# 🏦 Mini Bank Fraud Detection System
+#  Mini Bank Fraud Detection System
 
 A console-based banking simulation in C that implements rule-based fraud detection — automatically freezing accounts when transactions breach defined behavioral limits.
 
